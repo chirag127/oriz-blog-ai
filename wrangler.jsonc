@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "oriz-blog-ai",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": "./out",
+    "base_path": "/blog/ai",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // Preview on workers.dev only. Routes on oriz.in/blog/ai/* attach in the Finalize stage.
+  "workers_dev": true
+}

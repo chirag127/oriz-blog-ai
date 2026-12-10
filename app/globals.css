@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "@chirag127/layout/theme.css";
+@import "fumadocs-ui/css/shadcn.css";
+@import "fumadocs-ui/css/preset.css";
+
+/* Kit packages ship built JS; let Tailwind scan their classes. */
+@source "../node_modules/@chirag127/layout/dist";
+@source "../node_modules/@chirag127/consent/dist";
+@source "../node_modules/@chirag127/ads/dist";
+
+html {
+  scroll-padding-top: 1rem;
+}
+
+/* Glossary popovers: keep them readable in both themes and respect reduced motion. */
+[popover] {
+  color: var(--popover-foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

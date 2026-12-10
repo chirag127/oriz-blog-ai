@@ -1,0 +1,49 @@
+---
+type: Reference
+description: How the AI blog hub site is built - Next.js 16 static export with Fumadocs MDX, one catch-all route, kit shell, Pagefind, assets-only Worker under /blog/ai.
+tags: [architecture, nextjs, fumadocs, pagefind, cloudflare, blog]
+generated:
+  by: claude
+  at: 2026-12-11
+---
+
+# Architecture
+
+## Build
+
+- Next.js 16.5.1 App Router, `output: 'export'`, `trailingSlash: true`, `basePath: '/blog/ai'`, webpack build.
+- MDX is compiled at build time by `fumadocs-mdx` 16.1.1 with the macro API: `defineDocs` lives in `lib/source.ts` (not `source.config.ts`), and `next.config.mjs` lists it in `createMDX({ macro: { include } })`.
+- `source.config.ts` only holds global MDX options: `remarkMdxMermaid`, `remarkGlossary` (build-time glossary popovers) and Shiki light/dark themes.
+- No AI calls at runtime or in CI. TL;DR comes from frontmatter. Related posts are scored at build time (`lib/blog.ts`, same category, subcategory, shared tags).
+
+## Routes
+
+- `app/page.tsx`: hub home (categories, complete guides, newest guides).
+- `app/[...path]/page.tsx`: one catch-all route for posts (`/<slug>/`), categories (`/<category>/`), subcategories (`/<category>/<subcategory>/`) and pagination (`.../page/<n>/`, 12 per page). `lib/routes.ts` parses paths; only categories and subcategories with posts get pages.
+- `app/glossary/page.tsx`, `app/not-found.tsx` (exported as `404.html`), `app/sitemap.ts`. robots.txt is handled by the oriz.in root site.
+- Public post URL today: `https://oriz.in/blog/ai/<slug>/`. The flat `/blog/<slug>/` URL from the content decisions needs a redirect or route in the Finalize stage.
+
+## Links in posts
+
+- `resolveHubHref` (`lib/blog.ts`): `/blog/<slug>/` for a slug in this hub becomes an in-hub link; `/blog/ai/...` becomes an in-hub link; any other root path becomes absolute `https://oriz.in/...` (other hubs).
+- `ToolLink` resolves `app/tool` ids from `lib/tools.ts` to `https://oriz.in/<app>/<tool>/` (PDF text uses `/pdf/extract-text/`).
+
+## UI
+
+- Shell: `@chirag127/layout` (vendored tarball) - header with oriz.in sections and settings gear, left sidebar with this hub's categories, phone drawer, Pagefind Ctrl+K search. Nothing sticky.
+- Right column: on-page TOC (from 1280 px). In-content collapsible TOC (`InlineTOC`) above every post.
+- Fumadocs UI supplies callouts, code blocks, tables and prose styles through `fumadocs-ui/css/shadcn.css` + `preset.css` on top of the kit theme.
+- Headings are local components (`components/mdx/Heading.tsx`) so search excerpts do not include "Copy Anchor Link".
+- Charts: CSS bars plus a data table in static HTML; Recharts loads by dynamic import near the viewport. Mermaid: source shown in HTML; mermaid.js loads near the viewport and re-renders on theme change.
+- Glossary popovers use the native Popover API (`components/mdx/GlossaryTerm.tsx`), no JavaScript.
+
+## SEO, consent, ads
+
+- `@chirag127/seo`: page metadata with canonical `https://oriz.in/blog/ai/...`, JSON-LD Article, BreadcrumbList, FAQPage (parsed from the `## Frequently asked questions` section), WebSite on the home page, sitemap.
+- `@chirag127/consent`: Cloudflare beacon only when a token is set; GA4, Clarity, PostHog only after consent.
+- `@chirag127/ads`: off unless `NEXT_PUBLIC_ADS_ENABLED`, a client and a slot are set. No ad slot on posts with `sensitive: true`. The hub has no AI output panels.
+
+## Hosting
+
+- `wrangler.jsonc`: Worker `oriz-blog-ai`, assets only (no `main`), `assets.base_path: /blog/ai`, `not_found_handling: 404-page`, `workers_dev: true`, no routes.
+- `scripts/postbuild.ts` flattens RSC segment files, checks the Pagefind bundle exists, fails on unprefixed `/_next/` URLs and above 19,000 output files.

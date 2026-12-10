@@ -1,0 +1,5 @@
+/blog/ai/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/blog/ai/pagefind/*
+  Cache-Control: public, max-age=3600
