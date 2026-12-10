@@ -1,0 +1,149 @@
+{
+  "hub": "ai",
+  "generated": "2026-12-11",
+  "sources_scanned": [
+    "oriz-site/src/content/library (134 articles; AI-hub items: 2)",
+    "oriz-site/content/blog (476 posts; AI-hub items: 16)",
+    "personal-finance-encyclopedia/legacy (no AI-hub items found; grep for chatgpt|llm|generative ai|claude|gemini returned none)"
+  ],
+  "note": "Old repos were read only. Nothing was deleted. Sources can be deleted only after the Finalize stage adds redirects from old_url_guess to /blog/<new_slug>/.",
+  "items": [
+    {
+      "old_path": "oriz-site/src/content/library/ai-data/ai-engineering/production-ai/01-rag-retrieval-augmented-generation.md",
+      "old_url_guess": "/ai-data/ai-engineering/rag-retrieval-augmented-generation/",
+      "new_slug": "rag-retrieval-augmented-generation-guide",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/ai-data/ai-engineering/production-ai/02-evaluating-llm-applications.md",
+      "old_url_guess": "/ai-data/ai-engineering/evaluating-llm-applications/",
+      "new_slug": "evaluating-llm-applications",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/content/blog/2026-07-02-claude-code-vs-opencode/index.mdx",
+      "old_url_guess": "/blog/2026-07-02-claude-code-vs-opencode/",
+      "new_slug": "claude-code-vs-opencode",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/content/blog/ai-agent-workflows/index.mdx",
+      "old_url_guess": "/blog/ai-agent-workflows/",
+      "new_slug": "ai-agents-explained",
+      "status": "merged",
+      "also_into": ["ai-assistants-india-guide"]
+    },
+    {
+      "old_path": "oriz-site/content/blog/ai-rag-pipelines-real-world.mdx",
+      "old_url_guess": "/blog/ai-rag-pipelines-real-world/",
+      "new_slug": "rag-retrieval-augmented-generation-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-17-genai.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-17-genai/",
+      "new_slug": "prompt-engineering-practical-guide",
+      "status": "merged",
+      "also_into": ["ai-assistants-india-guide"],
+      "gap": "SSE streaming API detail and course list not carried over; candidate for a future automation/ai-apis-and-own-keys post"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-18-rag.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-18-rag/",
+      "new_slug": "rag-retrieval-augmented-generation-guide",
+      "status": "merged",
+      "gap": "pgvector FastAPI lab project not carried over"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-19-agents.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-19-agents/",
+      "new_slug": "ai-agents-explained",
+      "status": "merged",
+      "gap": "LangGraph data-cleaning lab project not carried over"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-21-genai-fundamentals.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-21-genai-fundamentals/",
+      "new_slug": "ai-assistants-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-22-vector-databases.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-22-vector-databases/",
+      "new_slug": "rag-retrieval-augmented-generation-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-23-rag-architectures.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-23-rag-architectures/",
+      "new_slug": "rag-retrieval-augmented-generation-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-24-langchain.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-24-langchain/",
+      "new_slug": "ai-agents-explained",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-25-langgraph.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-25-langgraph/",
+      "new_slug": "ai-agents-explained",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/it-career-guide/part-26-multi-agent.mdx",
+      "old_url_guess": "/blog/it-career-guide/part-26-multi-agent/",
+      "new_slug": "ai-agents-explained",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/old-laptop-home-server/part-4-local-ai-agents.mdx",
+      "old_url_guess": "/blog/old-laptop-home-server/part-4-local-ai-agents/",
+      "new_slug": "run-llm-locally-16gb-laptop",
+      "status": "merged",
+      "also_into": ["ai-agents-explained"]
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-home-server-series/part-3-local-ai-ollama-odysseus.mdx",
+      "old_url_guess": "/blog/windows-home-server-series/part-3-local-ai-ollama-odysseus/",
+      "new_slug": "run-llm-locally-16gb-laptop",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-6-local-ai-maintenance.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-6-local-ai-maintenance/",
+      "new_slug": "run-llm-locally-16gb-laptop",
+      "status": "merged",
+      "gap": "PowerShell monitoring and Telegram alert half belongs to the tech hub (developer-and-web/docker-and-homelab)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-4-automation-monitoring-apps.mdx",
+      "old_url_guess": "/blog/windows-native-home-server/part-4-automation-monitoring-apps/",
+      "new_slug": "self-host-n8n-windows",
+      "status": "pending",
+      "gap": "n8n part maps to ai/automation/n8n; Uptime Kuma part belongs to tech. Not written in this stage."
+    }
+  ],
+  "assigned_to_other_hubs": [
+    {
+      "old_path": "oriz-site/src/content/library/ai-data/data-engineering/python-data/01-python-data-workflows.md",
+      "hub": "tech"
+    },
+    {
+      "old_path": "oriz-site/content/blog/lifetime-reading-curriculum-book-categories/part-03-automated-library-organizer.mdx",
+      "hub": "learn"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/ (part-04, part-08, part-09, verylongprompt.md: trading APIs and bots)",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/windows-native-home-server/part-8-telegram-bots-webhooks.mdx",
+      "hub": "tech"
+    },
+    { "old_path": "oriz-site/content/blog/windows-home-server-series/part-4-automation-monitoring.mdx", "hub": "tech" },
+    { "old_path": "oriz-site/content/blog/india-drug-scheduling/part-6-ai-fake-prescriptions.mdx", "hub": "health" }
+  ],
+  "counts": { "migrated": 3, "merged": 14, "pending": 1 }
+}
