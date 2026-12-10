@@ -121,8 +121,8 @@
       "old_path": "oriz-site/content/blog/windows-native-home-server/part-4-automation-monitoring-apps.mdx",
       "old_url_guess": "/blog/windows-native-home-server/part-4-automation-monitoring-apps/",
       "new_slug": "self-host-n8n-windows",
-      "status": "pending",
-      "gap": "n8n part maps to ai/automation/n8n; Uptime Kuma part belongs to tech. Not written in this stage."
+      "status": "migrated",
+      "gap": "Uptime Kuma half belongs to the tech hub; n8n half rewritten as self-host-n8n-windows."
     }
   ],
   "assigned_to_other_hubs": [
@@ -145,5 +145,5 @@
     { "old_path": "oriz-site/content/blog/windows-home-server-series/part-4-automation-monitoring.mdx", "hub": "tech" },
     { "old_path": "oriz-site/content/blog/india-drug-scheduling/part-6-ai-fake-prescriptions.mdx", "hub": "health" }
   ],
-  "counts": { "migrated": 3, "merged": 14, "pending": 1 }
+  "counts": { "migrated": 4, "merged": 14, "pending": 0 }
 }
