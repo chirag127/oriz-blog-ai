@@ -30,7 +30,7 @@ generated:
 
 ## UI
 
-- Shell: `@chirag127/layout` 0.2.0 (vendored tarball) - header with oriz.in sections and settings gear (`https://oriz.in/settings/`), left sidebar with this hub's categories, phone drawer, Pagefind Ctrl+K search. Nothing sticky.
+- Shell: `@chirag127/layout` 0.2.1 (vendored tarball; the kit keeps the header search label on one line with an ellipsis, so the hub needs no CSS workaround) - header with oriz.in sections and settings gear (`https://oriz.in/settings/`), left sidebar with this hub's categories, phone drawer, Pagefind Ctrl+K search. Nothing sticky.
 - The desktop sidebar collapses to a 56 px rail (kit default `collapsible`, state kept in `localStorage`). Hover or keyboard focus on the rail peeks a 256 px overlay without moving main. Tooltips are Base UI and load in their own chunk. The hub has no AI features, so it vendors no `oz-ai` or `ai-settings`.
 - Delete `.next` before a build after a kit upgrade; a stale cache keeps old kit CSS.
 - Right column: on-page TOC (from 1280 px). In-content collapsible TOC (`InlineTOC`) above every post.
