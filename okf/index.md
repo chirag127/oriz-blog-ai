@@ -13,7 +13,7 @@ license: "MIT"
 
 ## Quick facts
 
-- Repo `chirag127/oriz-blog-ai` is the `hubs/oriz-blog-ai/` submodule of the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz`. Shared blog assets (`/blog/` index, RSS, redirects, cross-hub checks, taxonomy) live in `oriz-guides`.
+- Repo `chirag127/oriz-blog-ai` is the `hubs/oriz-blog-ai/` submodule of the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz-root`. Shared blog assets (`/blog/` index, RSS, redirects, cross-hub checks, taxonomy) live in `oriz-guides`.
 - Content lives in `content/<category>/<subcategory>/<slug>.mdx`.
 - The site serves posts at `/blog/ai/<slug>/` (Worker base path `/blog/ai`). The flat `/blog/<slug>/` URL needs a Finalize-stage redirect.
 - `migration.json` maps every old oriz-site item that belongs to this hub to a new slug.

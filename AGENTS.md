@@ -5,8 +5,8 @@ The AI tools and automation blog hub at `oriz.in/blog/ai/`. Read `okf/index.md` 
 ## Location
 
 - This repo (`chirag127/oriz-blog-ai`) is a Git submodule at `hubs/oriz-blog-ai/` in the blog umbrella `chirag127/oriz-guides`.
-  The umbrella is itself the `guides/` submodule of the top umbrella `chirag127/oriz`.
-- Local path: `C:/ws/repos/own/public/oriz-guides/hubs/oriz-blog-ai`.
+  The umbrella is itself the `guides/` submodule of the top umbrella `chirag127/oriz-root`.
+- Local path: `C:/ws/repos/own/public/oriz-in/guides/hubs/oriz-blog-ai`.
 - Shared blog assets (`/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy, new-hub template) live in `oriz-guides`, not here.
 - The build uses no paths outside this repo. Kit packages come only from `vendor/` tarballs.
 
