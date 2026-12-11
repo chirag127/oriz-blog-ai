@@ -2,6 +2,14 @@
 
 The AI tools and automation blog hub at `oriz.in/blog/ai/`. Read `okf/index.md` first.
 
+## Location
+
+- This repo (`chirag127/oriz-blog-ai`) is a Git submodule at `hubs/oriz-blog-ai/` in the blog umbrella `chirag127/oriz-guides`.
+  The umbrella is itself the `guides/` submodule of the top umbrella `chirag127/oriz`.
+- Local path: `C:/ws/repos/own/public/oriz-guides/hubs/oriz-blog-ai`.
+- Shared blog assets (`/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy, new-hub template) live in `oriz-guides`, not here.
+- The build uses no paths outside this repo. Kit packages come only from `vendor/` tarballs.
+
 ## Stack
 
 - Next.js 16.5.1 static export, `basePath: '/blog/ai'`, webpack build. Fumadocs MDX 16 (macro API in `lib/source.ts`) and Fumadocs UI styles.

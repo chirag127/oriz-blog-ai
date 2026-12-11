@@ -9,6 +9,13 @@ generated:
 
 # Architecture
 
+## Location
+
+- Repo `chirag127/oriz-blog-ai` is a Git submodule at `hubs/oriz-blog-ai/` in the blog umbrella `chirag127/oriz-guides`. `oriz-guides` is the `guides/` submodule of the top umbrella `chirag127/oriz` (home site, with `apps/` = oriz-apps and `kit/` = oriz-kit).
+- Locally: `C:/ws/repos/own/public/oriz-guides/hubs/oriz-blog-ai`.
+- Shared blog assets live in `oriz-guides`: the `/blog/` index page, `/blog/rss.xml`, the redirect list builder, cross-hub checks, the migration report, taxonomy and blog rules, and the new-hub template.
+- The build reads no paths outside this repo. Kit packages come from `vendor/` tarballs, so moving the folder needs no config change.
+
 ## Build
 
 - Next.js 16.5.1 App Router, `output: 'export'`, `trailingSlash: true`, `basePath: '/blog/ai'`, webpack build.
